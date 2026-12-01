@@ -7,6 +7,6 @@ if __name__ == '__main__':  # special meaning for Python execution, but we will 
     testID = 0
 
     if testID == 0:
-        pass
+        leetcode_stock_trade_i()
     else:
         print("wrong testID, not supported")
